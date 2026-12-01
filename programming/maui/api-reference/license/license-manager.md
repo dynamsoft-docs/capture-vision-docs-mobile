@@ -56,6 +56,9 @@ static void SetDeviceFriendlyName(string name);
 
 `[in] name`: The name of the device.
 
+> [!NOTE]
+> Starting with Dynamsoft Capture Vision Bundle v3.6.1000 and Dynamsoft Barcode Reader Bundle v11.6.1000, the maximum length of the name string is 64 characters; allowed characters are letters (a–z, A–Z), digits (0–9), hyphen (-), underscore (_), and period (.), and the string must start and end with a letter or digit.
+
 ### GetDeviceUUID
 
 Returns the unique identifier (UUID) of the device.

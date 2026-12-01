@@ -81,6 +81,9 @@ class func setDeviceFriendlyName(_ name: String)
 
 `name`: A string representing the device which is easier to recognize than its UUID.
 
+> [!NOTE]
+> Starting with Dynamsoft Capture Vision Bundle v3.6.1000 and Dynamsoft Barcode Reader Bundle v11.6.1000, the maximum length of the name string is 64 characters; allowed characters are letters (a–z, A–Z), digits (0–9), hyphen (-), underscore (_), and period (.), and the string must start and end with a letter or digit.
+
 ### getDeviceUUID
 
 Get the unique identifier of the device.
