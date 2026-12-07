@@ -36,7 +36,7 @@ class LicenseManager
 Initializes the license for the application using a license key.
 
 ```java
-static void initLicense(final String license, @Nullable final LicenseVerificationListener listener);
+public static void initLicense(final String license, @Nullable final LicenseVerificationListener listener);
 ```
 
 **Parameters**
@@ -44,6 +44,25 @@ static void initLicense(final String license, @Nullable final LicenseVerificatio
 `[in] license`: The license key to be used for initialization.
 
 `[in] listener`: A listener object of `LicenseVerificationListener` to monitor the license activation status.
+
+**Kotlin example**
+
+```kotlin
+LicenseManager.initLicense(key) { isSuccess, error ->
+    if (!isSuccess) {
+        error?.printStackTrace()
+    }
+}
+```
+
+**Deprecated overload**
+
+The overload that takes an Android `Context` is deprecated. Use `initLicense(license, listener)` for new code and omit the `context` argument when migrating.
+
+```java
+@Deprecated
+public static void initLicense(String license, Context context, LicenseVerificationListener listener);
+```
 
 ### setDeviceFriendlyName
 
