@@ -9,6 +9,20 @@ noTitleIndex: true
 
 # Release Notes - DynamsoftCaptureVision iOS v3.x
 
+## 3.6.6000 (12/22/2026)
+
+### New
+
+- Added [`isInverted`]({{ site.dbr_ios_api }}barcode-result-item.html#isinverted) to `DSBarcodeResultItem` and [`isInverted`]({{ site.dbr_ios_api }}decoded-barcode-element.html#isinverted) to `DSDecodedBarcodeElement` to indicate whether the barcode image has light bars on a dark background.
+
+### Fixed
+
+- Fixed several known crash issues.
+
+### Security Updates
+
+- Updated third-party libraries to incorporate the latest security fixes.
+
 ## 3.6.5000 (11/13/2026)
 
 ### Fixed
