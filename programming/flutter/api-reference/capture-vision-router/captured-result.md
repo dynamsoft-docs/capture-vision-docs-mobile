@@ -24,7 +24,7 @@ class CapturedResult extends CapturedResultBase
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`items`](#items) | *List\<CapturedResultItem\>?* | A list of [`CapturedResultItem`](captured-result-item.md) objects. |
+| [`items`](#items) | *List\<CapturedResultItem\>?* | A list of [`CapturedResultItem`](../core/captured-result-item.md) objects. |
 | [`decodedBarcodesResult`](#decodedbarcodesresult) | [*DecodedBarcodesResult*]({{ site.dbr_flutter_api }}barcode-reader/decoded-barcodes-result.html) | All results of type `barcode` in the `CapturedResult` as a `DecodedBarcodesResult` object. |
 | [`recognizedTextLinesResult`](#recognizedtextlinesresult) | [*RecognizedTextLinesResult*]({{ site.dlr_flutter_api }}recognized-text-lines-result.html) | All results of type `textLine` in the `CapturedResult` as a `RecognizedTextLinesResult` object. |
 | [`processedDocumentResult`](#processeddocumentresult) | [*ProcessedDocumentResult*]({{ site.ddn_flutter_api }}processed-document-result.html) | All results of type `detectedQuad`, `deskewedImage` and `enhancedImage` in the `CapturedResult` as a `ProcessedDocumentResult` object. |
@@ -33,7 +33,7 @@ class CapturedResult extends CapturedResultBase
 
 ### items
 
-A list of [`CapturedResultItem`]({{ site.dcv_flutter_api }}captured-result-item.html) objects.
+A list of [`CapturedResultItem`](../core/captured-result-item.md) objects.
 
 ```dart
 List<CapturedResultItem>? items;

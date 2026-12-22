@@ -9,6 +9,7 @@ noTitleIndex: true
 
 # Release Notes Index - DynamsoftCaptureVisionBundle iOS
 
+- [3.6.6000 (12/22/2026)](ios-3.html#366000-12222026)
 - [3.6.5000 (11/13/2026)](ios-3.html#365000-11132026)
 - [3.6.4000 (10/22/2026)](ios-3.html#364000-10222026)
 - [3.6.2000 (08/14/2026)](ios-3.html#362000-08142026)

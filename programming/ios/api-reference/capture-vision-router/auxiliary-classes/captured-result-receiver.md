@@ -102,7 +102,7 @@ func onDecodedBarcodesReceived(_ result: DecodedBarcodesResult)
 
 **Parameters**
 
-`result` : A [`DSDecodedBarcodesResult`]({{site.dbr_ios_api}}decoded-barcodes-result.html}}) object as a decoded barcode result.
+`result` : A [`DSDecodedBarcodesResult`]({{site.dbr_ios_api}}decoded-barcodes-result.html) object as a decoded barcode result.
 
 ### onRecognizedTextLinesReceived
 
