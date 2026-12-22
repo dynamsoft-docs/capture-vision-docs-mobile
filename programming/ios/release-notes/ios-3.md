@@ -333,3 +333,13 @@ The following APIs are provided for configuring the `cameraToggleButton`:
 - Engineering Optimizations
   - Unified template-loading logic to reduce I/O overhead.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+- Changed the APIs for document results:
+  - Replaced `DSDetectedQuadsResult` and `DSNormalizedImagesResult` with [`DSProcessedDocumentResult`]({{ site.ddn_ios_api }}processed-document-result.html).
+  - Replaced the `items` property of `DSDetectedQuadsResult` with [`detectedQuadResultItems`]({{ site.ddn_ios_api }}processed-document-result.html#detectedquadresultitems), and the `items` property of `DSNormalizedImagesResult` with [`deskewedImageResultItems`]({{ site.ddn_ios_api }}processed-document-result.html#deskewedimageresultitems) and [`enhancedImageResultItems`]({{ site.ddn_ios_api }}processed-document-result.html#enhancedimageresultitems).
+  - Replaced `DSNormalizedImageResultItem` with [`DSDeskewedImageResultItem`]({{ site.ddn_ios_api }}deskewed-image-result-item.html) and [`DSEnhancedImageResultItem`]({{ site.ddn_ios_api }}enhanced-image-result-item.html). The `colourMode` setting applies to the enhanced image. The `location` property is now `sourceDeskewQuad` of `DSDeskewedImageResultItem`.
+  - Replaced `DSCapturedResultItemTypeNormalizedImage` of [`DSCapturedResultItemType`]({{ site.dcv_ios_api }}core/enum/captured-result-item-type.html) with `DSCapturedResultItemTypeDeskewedImage` and `DSCapturedResultItemTypeEnhancedImage`.
+  - Replaced `onDetectedQuadsReceived` and `onNormalizedImagesReceived` of `DSCapturedResultReceiver` and `DSCapturedResultFilter` with [`onProcessedDocumentResultReceived`]({{ site.dcv_ios_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html#onprocesseddocumentresultreceived).
+  - Replaced `detectedQuadsResult` and `normalizedImagesResult` of `DSCapturedResult` with [`processedDocumentResult`]({{ site.dcv_ios_api }}capture-vision-router/auxiliary-classes/captured-result.html#processeddocumentresult).
