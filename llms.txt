@@ -3,12 +3,12 @@ layout: null
 sitemap: false
 ---
 
-# Workflow Layer - Mobile Editions (v11.x)
+# Workflow Layer - Mobile Editions (v3.x)
 
 > Root Documentation: https://www.dynamsoft.com/barcode-reader/docs/llms.txt
 > This Layer URL: https://www.dynamsoft.com/capture-vision/docs/mobile/
 
-This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Workflow Layer APIs for mobile platform editions.
+This documentation covers Dynamsoft Capture Vision SDK v3.x. It defines the Workflow Layer APIs for mobile platform editions.
 
 **Language Editions:**
 - Android: https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/
