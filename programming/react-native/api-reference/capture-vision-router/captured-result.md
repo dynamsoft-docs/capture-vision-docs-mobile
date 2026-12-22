@@ -25,7 +25,7 @@ interface CapturedResult extends CapturedResultBase
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`decodedBarcodesResult`](#decodedbarcodesresult) | [*DecodedBarcodesResult*]({{ site.dbr_react_native_api }}barcode-reader/decoded-barcodes-result.html) | All results of type `barcode` in the `CapturedResult` as a `DecodedBarcodesResult` object. |
-| [`items`](#items) | *Array\<CapturedResultItem\>?* | An array of [`CapturedResultItem`](captured-result-item.md) objects. |
+| [`items`](#items) | *Array\<CapturedResultItem\>?* | An array of [`CapturedResultItem`](../core/captured-result-item.md) objects. |
 | [`parsedResult`](#parsedresult) | [*ParsedResult*]({{ site.dcp_react_native_api }}parsed-result.html) | All results of type `parsedResult` in the `CapturedResult` as a `ParsedResult` object. |
 | [`processedDocumentResult`](#processeddocumentresult) | [*ProcessedDocumentResult*]({{ site.ddn_react_native_api }}processed-document-result.html) | All results of type `detectedQuad`, `deskewedImage` and `enhancedImage` in the `CapturedResult` as a `ProcessedDocumentResult` object. |
 | [`recognizedTextLinesResult`](#recognizedtextlinesresult) | [*RecognizedTextLinesResult*]({{ site.dlr_react_native_api }}recognized-text-lines-result.html) | All results of type `textLine` in the `CapturedResult` as a `RecognizedTextLinesResult` object. |
@@ -50,7 +50,7 @@ decodedBarcodesResult?: DecodedBarcodesResult;
 
 ### items
 
-An array of [`CapturedResultItem`]({{ site.dcv_react_native_api }}captured-result-item.html) objects.
+An array of [`CapturedResultItem`](../core/captured-result-item.md) objects.
 
 ```js
 items?: CapturedResultItem[];

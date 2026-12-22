@@ -133,7 +133,7 @@ Future<CapturedResult> captureFileBytes(Uint8List bytes, String templateName) as
 
 ### addResultFilter
 
-Adds a result filter to process the captured results. This filter is of type [`MultiFrameResultCrossFilter`](multi-frame-cross-filter.md). Supported filters:
+Adds a result filter to process the captured results. This filter is of type [`MultiFrameResultCrossFilter`](../utility/multi-frame-cross-filter.md). Supported filters:
 
 - Cross-Verification: Improve the accuracy by cross-verifying the results.
 - De-duplication: Removes the duplicated results.

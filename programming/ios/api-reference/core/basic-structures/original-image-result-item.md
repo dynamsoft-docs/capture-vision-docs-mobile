@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # DSOriginalImageResultItem
 
-The `OriginalImageResultItem` class extends the [`CapturedResultItem`](captured-result.md) class and represents an original image result item.
+The `OriginalImageResultItem` class extends the [`CapturedResultItem`](captured-result-item.md) class and represents an original image result item.
 
 ## Definition
 

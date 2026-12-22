@@ -112,7 +112,7 @@ capture(
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -133,7 +133,7 @@ captureFile(
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -154,13 +154,13 @@ captureFileBytes(
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
 ### addFilter
 
-Adds a result filter to process the captured results. This filter is of type [`MultiFrameResultCrossFilter`](multi-frame-cross-filter.md). Supported filters:
+Adds a result filter to process the captured results. This filter is of type [`MultiFrameResultCrossFilter`](../utility/multi-frame-cross-filter.md). Supported filters:
 
 - Cross-Verification: Improve the accuracy by cross-verifying the results.
 - De-duplication: Removes the duplicated results.
@@ -236,7 +236,7 @@ startCapturing(templateName?: undefined | null | string): Promise<void>
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -260,7 +260,7 @@ switchCapturingTemplate(templateName: string): Promise<void>
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -284,7 +284,7 @@ getSimplifiedSettings(
 
 `[in] templateName`: Specifies a "CaptureVisionTemplate" to use. The following value are available for this parameter:
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -364,7 +364,7 @@ outputSettings(
 
 `[in] templateName`: The name of the template that you want to output.
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -393,7 +393,7 @@ outputSettingsToFile(
 
 `[in] templateName`: The name of the template that you want to output.
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 
@@ -437,7 +437,7 @@ updateSettings(
 
 `[in] templateName`: Specify the name of the template that you want to update.
 
-- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}core/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
+- One of the [`EnumPresetTemplate`]({{ site.dcv_react_native_api }}capture-vision-router/enum/preset-template.html) member. This is available only if you have never upload a new template via `initSettings` or `initSettingsFromFile`.
 - A string that represents one of the template name that you have uploaded via `initSettings` or `initSettingsFromFile`.
 - "" (empty string) to use the default template. The first template will be used if you have uploaded a template file via `initSettingsFromFile` or `initSettings`.
 

@@ -33,7 +33,7 @@ class CapturedResult : CapturedResultBase
 | --------- | ----------- |
 | [`DecodedBarcodesResult`](#decodedbarcodesresult) | A [`DecodedBarcodesResult`]({{ site.dbr_maui_api }}decoded-barcodes-result.html) object that represents all decoded barcode. |
 | [`ParsedResult`](#parsedresult) | A [`ParsedResult`]({{ site.dcp_maui_api }}parsed-result.html) that represents all parsed result items. |
-| [`RecognizedTextLinesResult`](#recognizedtextlinesresult) | A [`RecognizedTextLinesResult`]({{ site.dtr_maui_api }}recognized-text-lines-result.html) object that represents all recognized text lines. |
+| [`RecognizedTextLinesResult`](#recognizedtextlinesresult) | A [`RecognizedTextLinesResult`]({{ site.dlr_maui_api }}recognized-text-lines-result.html) object that represents all recognized text lines. |
 | [`ProcessedDocumentResult`](#processeddocumentresult) | A [`ProcessedDocumentResult`]({{ site.ddn_maui_api }}processed-document-result.html) objects, that represents all the detected quads, deskewed images or enhanced images. |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_maui_api }}core/captured-result-base.html):
@@ -64,7 +64,7 @@ ParsedResult ParsedResult { get; }
 
 ### RecognizedTextLinesResult
 
-A [`RecognizedTextLinesResult`]({{ site.dtr_maui_api }}recognized-text-lines-result.html) object that represents all recognized text lines within the original image.
+A [`RecognizedTextLinesResult`]({{ site.dlr_maui_api }}recognized-text-lines-result.html) object that represents all recognized text lines within the original image.
 
 ```csharp
 RecognizedTextLinesResult RecognizedTextLinesResult { get; }

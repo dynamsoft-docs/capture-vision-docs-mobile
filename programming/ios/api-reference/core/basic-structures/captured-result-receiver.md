@@ -61,7 +61,7 @@ func onCapturedResultReceived(_ result: CapturedResult)
 
 **Parameters**
 
-`result` : A [`DSCapturedResult`](captured-result.md) object as a captured result.
+`result` : A [`DSCapturedResult`](../../capture-vision-router/auxiliary-classes/captured-result.md) object as a captured result.
 
 ### onOriginalImageResultReceived
 
