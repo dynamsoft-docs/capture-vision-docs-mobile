@@ -41,6 +41,31 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Wor
 - Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
 - Web Edition: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
 
+## Other Module API Pages
+
+The API pages of these modules are on other documentation sites, so the Pages section does not list them. These links open the main API pages of each edition.
+
+**Document Normalizer:**
+- Android: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/android/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/android/api-reference/simplified-document-normalizer-settings.md)
+- iOS: [DSProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/ios/api-reference/processed-document-result.md), [DSSimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/ios/api-reference/simplified-document-normalizer-settings.md)
+- MAUI: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/maui/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/maui/api-reference/simplified-document-normalizer-settings.md)
+- React Native: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/react-native/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/react-native/api-reference/simplified-document-normalizer-settings.md)
+- Flutter: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/flutter/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/flutter/api-reference/simplified-document-normalizer-settings.md)
+
+**Label Recognizer:**
+- Android: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/android/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/android/api-reference/simplified-label-recognizer-settings.md)
+- iOS: [DSRecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/objectivec-swift/api-reference/recognized-text-lines-result.md), [DSSimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/objectivec-swift/api-reference/simplified-label-recognizer-settings.md)
+- MAUI: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/maui/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/maui/api-reference/simplified-label-recognizer-settings.md)
+- React Native: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/react-native/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/react-native/api-reference/simplified-label-recognizer-settings.md)
+- Flutter: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/flutter/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/mobile/programming/flutter/api-reference/simplified-label-recognizer-settings.md)
+
+**Code Parser:**
+- Android: [CodeParser](https://www.dynamsoft.com/code-parser/docs/mobile/programming/android/api-reference/code-parser.md), [ParsedResult](https://www.dynamsoft.com/code-parser/docs/mobile/programming/android/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/mobile/programming/android/api-reference/parsed-result-item.md)
+- iOS: [DSCodeParser](https://www.dynamsoft.com/code-parser/docs/mobile/programming/ios/api-reference/code-parser.md), [DSParsedResult](https://www.dynamsoft.com/code-parser/docs/mobile/programming/ios/api-reference/parsed-result.md), [DSParsedResultItem](https://www.dynamsoft.com/code-parser/docs/mobile/programming/ios/api-reference/parsed-result-item.md)
+- MAUI: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/mobile/programming/maui/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/mobile/programming/maui/api-reference/parsed-result-item.md)
+- React Native: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/mobile/programming/react-native/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/mobile/programming/react-native/api-reference/parsed-result-item.md)
+- Flutter: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/mobile/programming/flutter/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/mobile/programming/flutter/api-reference/parsed-result-item.md)
+
 ## Pages
 
 {% for article in site.pages %}{% if article.title %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endif %}
