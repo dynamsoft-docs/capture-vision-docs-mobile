@@ -270,3 +270,13 @@ The following APIs are provided for configuring the `CameraToggleButton`:
 - Engineering Optimizations
   - Unified template-loading logic to reduce I/O overhead.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+- Changed the APIs for document results:
+  - Replaced `DetectedQuadsResult` and `NormalizedImagesResult` with [`ProcessedDocumentResult`]({{ site.ddn_maui_api }}processed-document-result.html).
+  - Replaced the `Items` property of `DetectedQuadsResult` with [`DetectedQuadResultItems`]({{ site.ddn_maui_api }}processed-document-result.html#detectedquadresultitems), and the `Items` property of `NormalizedImagesResult` with [`DeskewedImageResultItems`]({{ site.ddn_maui_api }}processed-document-result.html#deskewedimageresultitems) and [`EnhancedImageResultItems`]({{ site.ddn_maui_api }}processed-document-result.html#enhancedimageresultitems).
+  - Replaced `NormalizedImageResultItem` with [`DeskewedImageResultItem`]({{ site.ddn_maui_api }}deskewed-image-result-item.html) and [`EnhancedImageResultItem`]({{ site.ddn_maui_api }}enhanced-image-result-item.html). The `ColourMode` setting applies to the enhanced image. The `Location` property is now `SourceDeskewQuad` of `DeskewedImageResultItem`.
+  - Renamed `CRIT_DETECTED_QUAD` of [`EnumCapturedResultItemType`]({{ site.dcv_maui_api }}core/enum/captured-result-item-type.html) to `DetectedQuad`, and replaced `CRIT_NORMALIZED_IMAGE` with `DeskewedImage` and `EnhancedImage`.
+  - Replaced `OnDetectedQuadsReceived` and `OnNormalizedImagesReceived` of [`ICapturedResultReceiver`]({{ site.dcv_maui_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html) with `OnProcessedDocumentResultReceived`.
+  - Replaced `DetectedQuadsResult` and `NormalizedImagesResult` of `CapturedResult` with [`ProcessedDocumentResult`]({{ site.dcv_maui_api }}capture-vision-router/auxiliary-classes/captured-result.html#processeddocumentresult).

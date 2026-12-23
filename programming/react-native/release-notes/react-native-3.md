@@ -289,3 +289,13 @@ The following APIs are provided for configuring the `cameraToggleButton`:
 - Engineering Optimizations
   - Unified template-loading logic to reduce I/O overhead.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+- Changed the APIs for document results:
+  - Replaced `DetectedQuadsResult` and `NormalizedImagesResult` with [`ProcessedDocumentResult`]({{ site.ddn_react_native_api }}processed-document-result.html).
+  - Replaced the `items` property of `DetectedQuadsResult` with [`detectedQuadResultItems`]({{ site.ddn_react_native_api }}processed-document-result.html#detectedquadresultitems), and the `items` property of `NormalizedImagesResult` with [`deskewedImageResultItems`]({{ site.ddn_react_native_api }}processed-document-result.html#deskewedimageresultitems) and [`enhancedImageResultItems`]({{ site.ddn_react_native_api }}processed-document-result.html#enhancedimageresultitems).
+  - Replaced `NormalizedImageResultItem` with [`DeskewedImageResultItem`]({{ site.ddn_react_native_api }}deskewed-image-result-item.html) and [`EnhancedImageResultItem`]({{ site.ddn_react_native_api }}enhanced-image-result-item.html). The `colourMode` setting applies to the enhanced image. The `location` property is now `sourceDeskewQuad` of `DeskewedImageResultItem`.
+  - Replaced `CRIT_NORMALIZED_IMAGE` of [`EnumCapturedResultItemType`]({{ site.dcv_react_native_api }}core/enum/captured-result-item-type.html) with `CRIT_DESKEWED_IMAGE` and `CRIT_ENHANCED_IMAGE`.
+  - Replaced `onDetectedQuadsReceived` and `onNormalizedImagesReceived` of `CapturedResultReceiver` with [`onProcessedDocumentResultReceived`]({{ site.dcv_react_native_api }}capture-vision-router/captured-result-receiver.html#onprocesseddocumentresultreceived).
+  - Replaced `detectedQuadsResult` and `normalizedImagesResult` of `CapturedResult` with [`processingDocumentResult`]({{ site.dcv_react_native_api }}capture-vision-router/captured-result.html#processeddocumentresult).

@@ -337,3 +337,13 @@ The following APIs are provided for configuring the `cameraToggleButton`:
 - Engineering Optimizations
   - Unified template-loading logic to reduce I/O overhead.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+- Changed the APIs for document results:
+  - Replaced `DetectedQuadsResult` and `NormalizedImagesResult` with [`ProcessedDocumentResult`]({{ site.ddn_android_api }}processed-document-result.html).
+  - Replaced `DetectedQuadsResult.getItems` with [`getDetectedQuadResultItems`]({{ site.ddn_android_api }}processed-document-result.html#getdetectedquadresultitems), and `NormalizedImagesResult.getItems` with [`getDeskewedImageResultItems`]({{ site.ddn_android_api }}processed-document-result.html#getdeskewedimageresultitems) and [`getEnhancedImageResultItems`]({{ site.ddn_android_api }}processed-document-result.html#getenhancedimageresultitems).
+  - Replaced `NormalizedImageResultItem` with [`DeskewedImageResultItem`]({{ site.ddn_android_api }}deskewed-image-result-item.html) and [`EnhancedImageResultItem`]({{ site.ddn_android_api }}enhanced-image-result-item.html). The `colourMode` setting applies to the enhanced image. The `getLocation` method is now `getSourceDeskewQuad` of `DeskewedImageResultItem`.
+  - Replaced `CRIT_NORMALIZED_IMAGE` of [`EnumCapturedResultItemType`]({{ site.dcv_android_api }}core/enum/captured-result-item-type.html) with `CRIT_DESKEWED_IMAGE` and `CRIT_ENHANCED_IMAGE`.
+  - Replaced `onDetectedQuadsReceived` and `onNormalizedImagesReceived` of `CapturedResultReceiver` and `CapturedResultFilter` with [`onProcessedDocumentResultReceived`]({{ site.dcv_android_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html#onprocesseddocumentresultreceived).
+  - Replaced `getDetectedQuadsResult` and `getNormalizedImagesResult` of `CapturedResult` with [`getProcessedDocumentResult`]({{ site.dcv_android_api }}capture-vision-router/auxiliary-classes/captured-result.html#getprocesseddocumentresult).
